@@ -1,4 +1,4 @@
-# mini-harness
+# mini-agent-harness
 
 一个 300–500 行的文档问答 Agent harness：给模型 3 个工具、一个带边界的主循环、一套可量化的上下文管理，用 30 题评测证明它可靠。
 
