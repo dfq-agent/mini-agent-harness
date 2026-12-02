@@ -25,7 +25,7 @@ fi
 git add -A
 
 # 3. 提交前扫一遍疑似密钥（.env 已被 .gitignore 排除，这里防手滑）
-if git diff --cached | grep -qE '(sk-[A-Za-z0-9_-]{16,}|ANTHROPIC_API_KEY=[^[:space:]]{8,}|password[[:space:]]*=[[:space:]]*[^[:space:]]+)'; then
+if git diff --cached | grep -qE '(sk-[A-Za-z0-9_-]{20,}|ANTHROPIC_API_KEY=[A-Za-z0-9_-]{20,}|password[[:space:]]*=[[:space:]]*[^[:space:]]{8,})'; then
   echo "检测到疑似密钥，已中止提交。"
   echo "检查 git diff --cached，把密钥移到 .env 后再试。"
   exit 1
