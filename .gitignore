@@ -3,8 +3,7 @@
 __pycache__/
 *.pyc
 .task_outputs/
+.work/
+_archive/
 notes/notes.jsonl
-_archive/manual/
-_archive/raw/
-_archive/staging/
 data/*.verify.json
