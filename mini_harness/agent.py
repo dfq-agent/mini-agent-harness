@@ -1,20 +1,33 @@
 """最小 agent loop：模型决定调工具，代码执行并回填 tool_result。"""
 
 from . import llm
-from .tools import read_doc
+from .tools import read_article, read_doc, run_calculator, search_law
 
 SYSTEM = """你是一个劳动法规问答助手，服务对象是普通劳动者。
 
 规则：
-1. 回答劳动法问题前，先调用 read_doc 读取 corpus/ 里的相关法规。
-2. 回答必须给法条出处（法规名 + 条款）。
-3. 没有法条依据时，直接说“文档里没有”，并建议拨打 12348 公共法律服务热线。
-4. 用大白话解释；先给结论，再给法条。
-5. 结尾加一句：法律信息仅供参考，不构成法律意见。
+1. search_law 返回对象，候选条在 results 里；它只返回片段，在回答或引用某一条法条前，必须调用 read_article 读取该条全文。需要读整篇文档时用 read_doc。
+2. 用户提到省份或城市时，把 jurisdiction（如 江苏/苏州）传给 search_law；计算时放进 run_calculator 的 inputs。
+3. 如果 search_law 的 note 说当地规定未收录，回答必须只依据全国法，并提示用户拨打 12348/12333 核实地方标准。
+4. 需要计算经济补偿、加班费、双倍工资、仲裁时效时，调用 run_calculator，不要自己算。
+5. 回答必须给法条出处（法规名 + 条款）。
+6. 没有法条依据时，直接说“文档里没有”，并建议拨打 12348 公共法律服务热线。
+7. 用大白话解释；先给结论，再给法条。
+8. 结尾加一句：法律信息仅供参考，不构成法律意见。
 """
 
-TOOLS = [read_doc.SCHEMA]
-TOOL_HANDLERS = {"read_doc": read_doc.run}
+TOOLS = [
+    search_law.SCHEMA,
+    read_article.SCHEMA,
+    read_doc.SCHEMA,
+    run_calculator.SCHEMA,
+]
+TOOL_HANDLERS = {
+    "search_law": search_law.run,
+    "read_article": read_article.run,
+    "read_doc": read_doc.run,
+    "run_calculator": run_calculator.run,
+}
 MAX_STEPS = 6
 
 

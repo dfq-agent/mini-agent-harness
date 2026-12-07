@@ -1,0 +1,9 @@
+{
+  "id": "wage_arrears",
+  "name": "欠薪",
+  "keywords": ["欠薪", "拖欠工资", "不发工资", "工资没发", "克扣工资", "拖工资"],
+  "required_slots": ["employment_status", "start_date", "monthly_wage", "contract_signed"],
+  "evidence": ["工资流水", "工资条", "考勤记录", "聊天记录/欠条", "解除或离职通知"],
+  "actions": ["与单位协商并保留记录", "向劳动监察投诉（12333）", "1 年内申请劳动仲裁", "复杂/大额转 12348/法律援助"],
+  "escalate": "大额、群体、证据不足、时效临近"
+}

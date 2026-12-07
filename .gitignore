@@ -4,3 +4,7 @@ __pycache__/
 *.pyc
 .task_outputs/
 notes/notes.jsonl
+_archive/manual/
+_archive/raw/
+_archive/staging/
+data/*.verify.json

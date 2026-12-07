@@ -1,0 +1,926 @@
+{
+  "employment_promotion": {
+    "detected_count": 69,
+    "expected": 69,
+    "sha256": "0bba65a90b470252e7f82b3cf6f8d7df94b06c87fed0692c0a19dcad16a17fee",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 36,
+        "sha256": "b37d69e6b6d58aba32a288edec5b7cb6ee86bf831e7af1b9c355aceaaa267f32"
+      },
+      {
+        "article_no": "第十八条",
+        "number": 18,
+        "chars": 49,
+        "sha256": "ee9cb48d59c57501e8995e32e16d9d43195c05a8460c2aa9e12527fda4ef02e7"
+      },
+      {
+        "article_no": "第三十五条",
+        "number": 35,
+        "chars": 213,
+        "sha256": "32b6aefdc4627602491b8de1a8808595e3e657effb4126b2c78c3b205c180684"
+      },
+      {
+        "article_no": "第五十二条",
+        "number": 52,
+        "chars": 178,
+        "sha256": "8d083db72f9d2438e99fd3e70924798a8df29c480cc6289dd7056a59aef6a1e2"
+      },
+      {
+        "article_no": "第六十九条",
+        "number": 69,
+        "chars": 1173,
+        "sha256": "56060fda7cdbdb04384401716775f99fb6c7db07ba6c06990479e5b5fb343c42"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://rlsbj.cq.gov.cn/zwgk_182/fdzdgknr/lzyj/falv/202103/t20210305_8968519.html"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "trade_union": {
+    "detected_count": 58,
+    "expected": 58,
+    "sha256": "742ed9f99eaf7150f6f1e30a3c075fdf14fadc8daee85467c833f3dc8330e878",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 65,
+        "sha256": "6c9505d2c36f88bbafb9ba821147b1291b249102c922cffeefa7c390e9cef5ee"
+      },
+      {
+        "article_no": "第十五条",
+        "number": 15,
+        "chars": 64,
+        "sha256": "5ee45d263da72851d8e15c1601273d313cbf698acee879bd74b9762ea1d00d04"
+      },
+      {
+        "article_no": "第三十条",
+        "number": 30,
+        "chars": 31,
+        "sha256": "5f86d561e173a0291a59ba2716d2ba2bcb3078285535ff07001ae8d7e00cd162"
+      },
+      {
+        "article_no": "第四十四条",
+        "number": 44,
+        "chars": 81,
+        "sha256": "1066db3b305c22f8e4aac7c28ab776c42e9a354413205305b68874f1491de331"
+      },
+      {
+        "article_no": "第五十八条",
+        "number": 58,
+        "chars": 160,
+        "sha256": "594cb8d92bca2dfe8fc9d43e5e7f62199f7e151ddb849d6fefec38f6736ae930"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://zhrsj.zhuhai.gov.cn/gkmlpt/content/3/3639/mpost_3639457.html"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "women_rights": {
+    "detected_count": 86,
+    "expected": 86,
+    "sha256": "76177f30a6844b98ce8dc12628c0508a2e5766c809c863b89d573d7c1fdbfd84",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 73,
+        "sha256": "c697b8c2a36c2d6cc6cf99c0e248f029bb73d81ec1aa0788ba9f3dfe121d05b2"
+      },
+      {
+        "article_no": "第二十二条",
+        "number": 22,
+        "chars": 173,
+        "sha256": "3a57c99392b790e03233b85a70796005b6ad246e7e74609ba95e688b64a7a3e6"
+      },
+      {
+        "article_no": "第四十四条",
+        "number": 44,
+        "chars": 161,
+        "sha256": "b6df0aa8aa9a44650c4990d5604c7e63b9d11c79f2aec0466e7aeaec230a454b"
+      },
+      {
+        "article_no": "第六十五条",
+        "number": 65,
+        "chars": 93,
+        "sha256": "8d56c1032ff9ae0455320bb2f1d4d5e82a35bc8d4fbb7ae43a8018a87ef99d10"
+      },
+      {
+        "article_no": "第八十六条",
+        "number": 86,
+        "chars": 166,
+        "sha256": "736bc4162c5322d1ad3bcea16f53358af121498eb575a6a6ff26a35bef0240c7"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/xinwen/2022-10/30/content_5722636.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "occupational_disease": {
+    "detected_count": 88,
+    "expected": 88,
+    "sha256": "4a64b480489754af54cd0986c0f8ca4a58ac553ea9faf5c9472c8e91ecff3606",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 55,
+        "sha256": "e546f319612a3aa7cb0633f887fc497a9258afbc2ae5450b5493be6c6e5ffd1c"
+      },
+      {
+        "article_no": "第二十三条",
+        "number": 23,
+        "chars": 67,
+        "sha256": "20421d47915d33776fcc0b87d6a87978090c7812d51a68f66257a3e8fb304b86"
+      },
+      {
+        "article_no": "第四十五条",
+        "number": 45,
+        "chars": 69,
+        "sha256": "8f75fd35500084dddacb4b65e56a61c1e33eb90291063a08292605bf53cff1c1"
+      },
+      {
+        "article_no": "第六十七条",
+        "number": 67,
+        "chars": 160,
+        "sha256": "9311f98c4e96696003981927c6ed902d26b9003fc375b31ae1dd973ed64eff70"
+      },
+      {
+        "article_no": "第八十八条",
+        "number": 88,
+        "chars": 16,
+        "sha256": "7709159bf29d4cbcc309791d4361119386cea2704dcdb6cb5141a59953b0e132"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://wjw.jiangsu.gov.cn/art/2023/2/27/art_49492_10770603.html"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "work_safety": {
+    "detected_count": 119,
+    "expected": 119,
+    "sha256": "8fbb41ed01c49590c129d5d505e4f8b1dc5c717ef46a4cc3ae889730ce521f4e",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 55,
+        "sha256": "5ba99abe86a47e6842db6b4477bd218701e7c5f9b93b6f19feec1e7158c684d9"
+      },
+      {
+        "article_no": "第三十条",
+        "number": 30,
+        "chars": 81,
+        "sha256": "eb3b68e679869c17c76d11524c761c8e404d0d17aa46a6e254565a5e3c03418c"
+      },
+      {
+        "article_no": "第六十条",
+        "number": 60,
+        "chars": 242,
+        "sha256": "d3673a10d14b01cf8529233c0646afb07962d9d6b0f6ec3601f5a8157bd05fe7"
+      },
+      {
+        "article_no": "第九十条",
+        "number": 90,
+        "chars": 322,
+        "sha256": "cc93467ef9c7dae75de39c3c8ccff1f762583d2a9ab6f8f4663a32a5ec0affe6"
+      },
+      {
+        "article_no": "第一百一十九条",
+        "number": 119,
+        "chars": 68,
+        "sha256": "b708a5577461dc46d8874ead453bc4ffffcdeb60516520f5399f1a9b796e6561"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202307/t20230719_3165526.html"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "public_institution_personnel_reg": {
+    "detected_count": 44,
+    "expected": 44,
+    "sha256": "50895ccd4e184eedc70a1c8312181f34f79b9d80fb2c103571b3cec367e7b4bc",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 62,
+        "sha256": "e98a6401c21839cf4186436ae39b0838bf09f9ad492a41fe501893efd572be96"
+      },
+      {
+        "article_no": "第十二条",
+        "number": 12,
+        "chars": 27,
+        "sha256": "8b3a4894a14784ab1f3683a51adca9f622cdfd3d574ed49e543df00bb4c35131"
+      },
+      {
+        "article_no": "第二十三条",
+        "number": 23,
+        "chars": 89,
+        "sha256": "f504a91081ba5649b9043d539b47ee83804dd71c696956937fba23fd45f461a7"
+      },
+      {
+        "article_no": "第三十四条",
+        "number": 34,
+        "chars": 43,
+        "sha256": "0adb7f7da3cd90dce4b1d3a478151a7e462b3dd0c8ca19addcf31dda9258e7fb"
+      },
+      {
+        "article_no": "第四十四条",
+        "number": 44,
+        "chars": 167,
+        "sha256": "666ed87e80332e79f13f19cb069d9427f2c458fedad3458a622eb0219642745b"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2014/content_2684460.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "labor_supervision_reg": {
+    "detected_count": 36,
+    "expected": 36,
+    "sha256": "f0bc7932baa518316bafc3efed3b687f23ca1c7121223009e7b29479ca5f18d4",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 70,
+        "sha256": "5438ed1d79f0293a0607734a377796326fbdd10624bec0f61fc197e27aca0364"
+      },
+      {
+        "article_no": "第十条",
+        "number": 10,
+        "chars": 148,
+        "sha256": "b85daaf4961fcf8768f0a6e57a7183507485e217221035800909ab7cf35870da"
+      },
+      {
+        "article_no": "第十九条",
+        "number": 19,
+        "chars": 103,
+        "sha256": "2a8c41a4ff823fe636bbfde3c7628470c352db99e3cb2da90322af88b246f8da"
+      },
+      {
+        "article_no": "第二十八条",
+        "number": 28,
+        "chars": 194,
+        "sha256": "942d812cb30c1da7215e00119b188fbcfd4851bb6f8cda9dd5a9af694f636187"
+      },
+      {
+        "article_no": "第三十六条",
+        "number": 36,
+        "chars": 168,
+        "sha256": "48ea6e2abc054e3e563031eb858625ba7cb8a293ab0a97857751e76286d93078"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2004/content_63042.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "paid_annual_leave_reg": {
+    "detected_count": 10,
+    "expected": 10,
+    "sha256": "66c92abbc309f653bb6aa0387e90edf2c213876d7a96d9981a5ecef767feca6a",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 40,
+        "sha256": "242048cc860c6cc9436ed56c34476673b598e8f62eebc6d87d1e8d254f847c84"
+      },
+      {
+        "article_no": "第三条",
+        "number": 3,
+        "chars": 79,
+        "sha256": "9d59352d66230d7dedc49d8c363f895418f7f674b72c34e8355f8dc8aaa8f4cd"
+      },
+      {
+        "article_no": "第六条",
+        "number": 6,
+        "chars": 66,
+        "sha256": "0232a87e6c241fd7972b765d77fb0f5950b46b17ed3e5cceba468ca31f57ec84"
+      },
+      {
+        "article_no": "第八条",
+        "number": 8,
+        "chars": 34,
+        "sha256": "53e52215544abe52f0cde8a13318339b473e276e57b768d1b6a20c946dbe7050"
+      },
+      {
+        "article_no": "第十条",
+        "number": 10,
+        "chars": 167,
+        "sha256": "67c5fdcda77956ff6d4bbb9418e892d9e78bb5ee35b9097cfc7ddf02b18e7887"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2008/content_859865.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "unemployment_insurance_reg": {
+    "detected_count": 33,
+    "expected": 33,
+    "sha256": "1b01fafe5e6d5c7f9888acaaf9e3a073ddc64482a5a3f6965ec8f42976578051",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 31,
+        "sha256": "92bede2eedccadfb599cab355c006cb875fda305416cfda3e694bc46bd30ca36"
+      },
+      {
+        "article_no": "第九条",
+        "number": 9,
+        "chars": 64,
+        "sha256": "dd8f4e504f996eb10654f5f835f1d1759ccfb77b98649e3dc08d57c47be9553e"
+      },
+      {
+        "article_no": "第十七条",
+        "number": 17,
+        "chars": 189,
+        "sha256": "40a8d809f5424af6d7db2d22aa1b12f683b0b2253cf358ab5906b564df2966d0"
+      },
+      {
+        "article_no": "第二十五条",
+        "number": 25,
+        "chars": 177,
+        "sha256": "3fe5741c88cad534b994a25e36f7a7d143fe4b74e5906f782b25a1171c363d97"
+      },
+      {
+        "article_no": "第三十三条",
+        "number": 33,
+        "chars": 1204,
+        "sha256": "db129b447f5c4c51547c8138411f7513b00298c73468c6b83691b21828fbf4ce"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://rlsbj.cq.gov.cn/zwgk_182/fdzdgknr/lzyj/xzfg/202103/t20210305_8968605.html"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "social_insurance_contribution_reg": {
+    "detected_count": 31,
+    "expected": 31,
+    "sha256": "d852a61f224563dd6dd255cfbe3d75443e14ba4418e109c33b6242b000855a5d",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 34,
+        "sha256": "20c755c8fb2c738ae200099ae5aa167bc7e29c81393115aac58149a53af80e39"
+      },
+      {
+        "article_no": "第八条",
+        "number": 8,
+        "chars": 70,
+        "sha256": "cac012cfdb935339353a1a2abb097f633be35f3d3e32edef3eff2a403b739c87"
+      },
+      {
+        "article_no": "第十六条",
+        "number": 16,
+        "chars": 141,
+        "sha256": "51d05122d4bf5563af3146d005e982c483cb77867b70a385bd034c4598cb302f"
+      },
+      {
+        "article_no": "第二十四条",
+        "number": 24,
+        "chars": 202,
+        "sha256": "32bf95dd41d87229831cbf12ee4c9d5394b956f1f061653d9b68e7ab70340af3"
+      },
+      {
+        "article_no": "第三十一条",
+        "number": 31,
+        "chars": 162,
+        "sha256": "ed1b26a5dfeaf74314d3c295e608734f47a9432d159872d2b3e1f760bcd958fb"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2019/content_5468951.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "child_labor_ban": {
+    "detected_count": 14,
+    "expected": 14,
+    "sha256": "498d0a86e8e7284cd2abc5bbcfb21c1d126edf29d690511eae792d3f3cabeb9c",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 60,
+        "sha256": "6084aa48c12c6dcb4f645ccf3ec0b88b59105b11c419c0398a818361bdad11f2"
+      },
+      {
+        "article_no": "第四条",
+        "number": 4,
+        "chars": 69,
+        "sha256": "092c405aa3b5d39dcc863b8f93a918a962d208740871e09456c37c2cfe7f86e3"
+      },
+      {
+        "article_no": "第八条",
+        "number": 8,
+        "chars": 54,
+        "sha256": "2928aacf6c3f76b6515adfe677d0141973d543022d90db504485168d37d81939"
+      },
+      {
+        "article_no": "第十一条",
+        "number": 11,
+        "chars": 118,
+        "sha256": "b31c58a50969536332ab181bb1d29b0d6229a0716979ec03508ea6b635df70a3"
+      },
+      {
+        "article_no": "第十四条",
+        "number": 14,
+        "chars": 199,
+        "sha256": "3b50105ca2a20c44a4d521bfef12116de7a714b41eb28692667d60835716bc6f"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2002/content_61798.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "labor_dispatch_reg": {
+    "detected_count": 29,
+    "expected": 29,
+    "sha256": "93578e34062c2b32cdd203716650688f31aa88677ac30e4b7b15825a6717cf09",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 106,
+        "sha256": "4bd8e1ca51c67a9d78d937b85e1493d0f82e504b1a1983d9ad6415a96756e28e"
+      },
+      {
+        "article_no": "第八条",
+        "number": 8,
+        "chars": 300,
+        "sha256": "b51e0fdb3bb78d997f2b33b5cc3491a869d3f14f0086344cf2cdbef106ea570f"
+      },
+      {
+        "article_no": "第十五条",
+        "number": 15,
+        "chars": 169,
+        "sha256": "22e8d53bb94156e4b13658162046382f1e5495d24256ca42ea6e2f7ed69a7606"
+      },
+      {
+        "article_no": "第二十二条",
+        "number": 22,
+        "chars": 64,
+        "sha256": "6a01b2398a8858d39f569dc1bcbb04aac4e1b1e6ce130481d209f172cf071e01"
+      },
+      {
+        "article_no": "第二十九条",
+        "number": 29,
+        "chars": 167,
+        "sha256": "88b0ab7b582e04a1d5bf2ea33112906bea2304f3d0c62050fcbad39aaf772dec"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2014/content_2667613.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "work_injury_determination": {
+    "detected_count": 27,
+    "expected": 27,
+    "sha256": "412509c59d1f59566227bed7100a704db31f2990616cb9a099ed6c0672112a60",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 52,
+        "sha256": "8771094b8607c9fdf5dd7100137ae5c5a5f7c7181f2b0dd2037dbc8447c9b0b5"
+      },
+      {
+        "article_no": "第七条",
+        "number": 7,
+        "chars": 55,
+        "sha256": "afe2cc721442e5870bfc58be4b7e2987ca133b1e0f11501760e4d5ac5d1b4e84"
+      },
+      {
+        "article_no": "第十四条",
+        "number": 14,
+        "chars": 57,
+        "sha256": "6fe59b1eeea4dc39decfe1e18db859c9f694ade05e7d0878c5cf09a07a3d82bc"
+      },
+      {
+        "article_no": "第二十一条",
+        "number": 21,
+        "chars": 56,
+        "sha256": "1212eac3062efa8cacda628480fac0b8ec087d46d32bf0c980f65c81c384d839"
+      },
+      {
+        "article_no": "第二十七条",
+        "number": 27,
+        "chars": 275,
+        "sha256": "2ee10caf936847f66561d4fe50b3e7fa1a192323edbe9bbcd9fe1d27ae4404b2"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2011/content_1858095.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "minimum_wage_reg": {
+    "detected_count": 15,
+    "expected": 15,
+    "sha256": "1463777ea22d852aa607a8ea0ea070ae1185d2f7252080f3f21221507dcd1e69",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 58,
+        "sha256": "dabf83c90e4455beba9a170de1d1e1cb8c33ce1babe9778e6b11b360d87823fa"
+      },
+      {
+        "article_no": "第四条",
+        "number": 4,
+        "chars": 105,
+        "sha256": "d043776f131d052af61fda290f0149ed63326cc76e7660028a019935efbebab7"
+      },
+      {
+        "article_no": "第八条",
+        "number": 8,
+        "chars": 191,
+        "sha256": "d910c98e9e85cdeb6a59664fa5d0f675485084ca01fa2e895dedb531765e52d0"
+      },
+      {
+        "article_no": "第十二条",
+        "number": 12,
+        "chars": 248,
+        "sha256": "8ce2f6c0c14ca2402007385d52787f2bbfe0fd4eaaa836848f5f0fab339a3f34"
+      },
+      {
+        "article_no": "第十五条",
+        "number": 15,
+        "chars": 218,
+        "sha256": "9dfa6d1d915592b6a470c402a708a45a95d8debcb96125b6d67d5f6534d022b2"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2004/content_62936.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "paid_annual_leave_impl": {
+    "detected_count": 19,
+    "expected": 19,
+    "sha256": "22d577bfc352fc84e619c1537b18d711fd284d3d9998731fa87d026422229d84",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 32,
+        "sha256": "3567ca3d82b420cd8142a90d55c3644f85ce0ba22c5c069f34edaf3c1461fa4c"
+      },
+      {
+        "article_no": "第五条",
+        "number": 5,
+        "chars": 116,
+        "sha256": "b0f87bef6254b2e8755ced710c5aba8b8089186fe47a9877a267fd84158e994d"
+      },
+      {
+        "article_no": "第十条",
+        "number": 10,
+        "chars": 163,
+        "sha256": "84fbb4c7f7df767416a6171973b4bff8f0bfb7c22cc2c4a8fe98828da50bbe10"
+      },
+      {
+        "article_no": "第十五条",
+        "number": 15,
+        "chars": 213,
+        "sha256": "3391bd083754c777221c6a1e24d004f98d2f5653a6496cbcd85f369e03149869"
+      },
+      {
+        "article_no": "第十九条",
+        "number": 19,
+        "chars": 162,
+        "sha256": "065897ae2259780f1b3a02e38f93288e7f9c11a4e36e0faab0a0e748eda5645b"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2009/content_1265995.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "medical_period_reg": {
+    "detected_count": 9,
+    "expected": 9,
+    "sha256": "c15dcc90f9b3a6a95bc3379f5b9b10c9e5feee24549c2099f3fc65e14aa49975",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 57,
+        "sha256": "0afd73f5bbb76d9a924ed10b556ca32ad9757fe96fa2497c7bddc5c68e49f35b"
+      },
+      {
+        "article_no": "第三条",
+        "number": 3,
+        "chars": 202,
+        "sha256": "59a408a2957d9559076d0e30ca26bf23429d1dff12dc48cbd8be015561e7c75f"
+      },
+      {
+        "article_no": "第五条",
+        "number": 5,
+        "chars": 35,
+        "sha256": "61c5c829c70699386bc71e7683df680123e62f5d0062cb432293dd6c70937f09"
+      },
+      {
+        "article_no": "第七条",
+        "number": 7,
+        "chars": 118,
+        "sha256": "b01dcfcc563d0ccbf540018e5c5bf978f4f26caf85e17bd7a6265ae7ad194d42"
+      },
+      {
+        "article_no": "第九条",
+        "number": 9,
+        "chars": 194,
+        "sha256": "ce8437cb72ecfae15ce9a6aa9a3fc69d2cc39150e664cc54aafdb1a4149c5f00"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/zhengce/2022-08/31/content_5711269.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "illegal_employment_compensation": {
+    "detected_count": 9,
+    "expected": 9,
+    "sha256": "718c7f3a02088c2378536836f0a106f823d2093a5db4f8471ad52a1faa13cd14",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 28,
+        "sha256": "527a87d221fab7d7ca1465d081377bbe328695a8a60df6dc35a20a4a035f2a62"
+      },
+      {
+        "article_no": "第三条",
+        "number": 3,
+        "chars": 145,
+        "sha256": "e791ca58dceca4e62ef954a3c54961d8aaa42e6cdce52cf44df17d066fdd78f8"
+      },
+      {
+        "article_no": "第五条",
+        "number": 5,
+        "chars": 197,
+        "sha256": "0457e8c5cdece09842329583c9ece8b53111ef43cfd9a6f9ce4f8b7bfb28c797"
+      },
+      {
+        "article_no": "第七条",
+        "number": 7,
+        "chars": 93,
+        "sha256": "d084adffb1cb53b2d2942079689b1580a6dd8bc187da3a2684157f18e1dcaaed"
+      },
+      {
+        "article_no": "第九条",
+        "number": 9,
+        "chars": 212,
+        "sha256": "84c79b3d9236cf35d23c7f5e503f20d809022c21d934ac67fe799c7b07ddc3ca"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2011/content_1865448.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "collective_contract_reg": {
+    "detected_count": 57,
+    "expected": 57,
+    "sha256": "b7720a363efc23bbaaa2400f36b7a7ecaf50e7388ddeaf4736adba48ac541e8c",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 69,
+        "sha256": "8e32fe085db81eb8e3ad2d6988b53e484cf8f486e04d6a9bcc9f440d45def277"
+      },
+      {
+        "article_no": "第十五条",
+        "number": 15,
+        "chars": 72,
+        "sha256": "5c6571b852d20b19ad20b911fbcf6c4c786c2f802805804073dc69bb499ce721"
+      },
+      {
+        "article_no": "第二十九条",
+        "number": 29,
+        "chars": 56,
+        "sha256": "f5184f20b06bb1ea63edfe0e6499911d1d5fabf2acd6792d5aef3a13a134e4a6"
+      },
+      {
+        "article_no": "第四十三条",
+        "number": 43,
+        "chars": 100,
+        "sha256": "b1071e2f911447f471fc6d8df7e5268909b7a91587cc51c2034d3b5cebf6f05d"
+      },
+      {
+        "article_no": "第五十七条",
+        "number": 57,
+        "chars": 197,
+        "sha256": "65f1702d518d8b0e3293cfd88447e3b27668fe3043987e1f20055f4b9be651bf"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2004/content_62937.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "arbitration_case_rules": {
+    "detected_count": 81,
+    "expected": 81,
+    "sha256": "62434e2d0ff69d5ccc46a1de6a7eb7cdef1c0873a628939df8ea44eb93aff89e",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 139,
+        "sha256": "1285648af16d65008909efb35532f485219afc4242b57870d36c6a6317aed7a6"
+      },
+      {
+        "article_no": "第二十一条",
+        "number": 21,
+        "chars": 33,
+        "sha256": "e838c87c17dc0ea494568d0dbef73ff0d02130958d51035cced89706d5038ae4"
+      },
+      {
+        "article_no": "第四十一条",
+        "number": 41,
+        "chars": 161,
+        "sha256": "5b7a8bc9da2be7283ea6b94e7cca9db300ec9944b699239aaa85d1666141f4f7"
+      },
+      {
+        "article_no": "第六十一条",
+        "number": 61,
+        "chars": 115,
+        "sha256": "a8c22fd32e4398354cba1755d880944e49a9338e753cc28a9507d54fa96eab48"
+      },
+      {
+        "article_no": "第八十一条",
+        "number": 81,
+        "chars": 223,
+        "sha256": "3a07bf72e0c602fb1cfe2e19cc4eeabb3f7805c61c289234ae82ca898f6778d2"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2017/content_5232371.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "arbitration_org_rules": {
+    "detected_count": 38,
+    "expected": 38,
+    "sha256": "eefd5f154bdc36e1aaf2acd1ef4599a108c2eb83e3eb45135e8bbe7837fc3f4f",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 111,
+        "sha256": "3bda2f6dbb4bc314603eec572f8b4eda2b172be11eda947670efbb8e9eb95a6d"
+      },
+      {
+        "article_no": "第十条",
+        "number": 10,
+        "chars": 79,
+        "sha256": "6758bf512dec1047311cef038f2b6173da13edd256c8351b6acf795db7cf8d2f"
+      },
+      {
+        "article_no": "第二十条",
+        "number": 20,
+        "chars": 100,
+        "sha256": "f4eef311f474b073c6c8b96969a1fffbe94ea8ad5666303619dc4d1a0fc76bd6"
+      },
+      {
+        "article_no": "第二十九条",
+        "number": 29,
+        "chars": 34,
+        "sha256": "a59cfc0ec0d4d6c3a1acb536942ce79ef4fc9a8ba7cbecb8aba02a90345aa710"
+      },
+      {
+        "article_no": "第三十八条",
+        "number": 38,
+        "chars": 224,
+        "sha256": "8a91027a2039ca577bd209a9d39732d2dde3ab4539af36f75ca968e37f2b68e2"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.gov.cn/gongbao/content/2017/content_5232373.htm"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "labor_dispute_interpretation_1": {
+    "detected_count": 54,
+    "expected": 54,
+    "sha256": "50e8931a379308e2ba2f4b71857fe49e651bde3c15eae221c6dc6e1d777a3e47",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 511,
+        "sha256": "f848ae2686feb0a2e367d9a0f92118e9b0da6bcdccaae5e28f5242f52e4d42de"
+      },
+      {
+        "article_no": "第十四条",
+        "number": 14,
+        "chars": 84,
+        "sha256": "0b639745407524d3c25b7115f5caaae6de97bab08f82b3808f80f3f521c4c17c"
+      },
+      {
+        "article_no": "第二十八条",
+        "number": 28,
+        "chars": 70,
+        "sha256": "5411885aa8688f835076da903dbe88250a3a1b126691e067c10806d97d595cd2"
+      },
+      {
+        "article_no": "第四十一条",
+        "number": 41,
+        "chars": 124,
+        "sha256": "f7018902cf088b19c63cc4b13bfd5b5ab410ad132bda13282e916f952280bb2d"
+      },
+      {
+        "article_no": "第五十四条",
+        "number": 54,
+        "chars": 206,
+        "sha256": "a449466c9076ebfdcf0afab76d5289a60b37c3fb7e18f11c8c3e8c6eae7f964a"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://www.court.gov.cn/zixun/xiangqing/282121.html"
+    ],
+    "verified_at": "2026-12-06"
+  },
+  "labor_dispute_interpretation_2": {
+    "detected_count": 21,
+    "expected": 21,
+    "sha256": "8840bca868263cb61dc8b4b59b5a883ee545521de01743f679829fdd682596b5",
+    "samples": [
+      {
+        "article_no": "第一条",
+        "number": 1,
+        "chars": 110,
+        "sha256": "6de51b0d1799ac199469cb1288074215e1446e22be20fda84414ec77f67c99bf"
+      },
+      {
+        "article_no": "第六条",
+        "number": 6,
+        "chars": 55,
+        "sha256": "fc368e52961daf9e6f3e11be2814fcb13c1e8c87fad5374e5b576917987673e1"
+      },
+      {
+        "article_no": "第十一条",
+        "number": 11,
+        "chars": 171,
+        "sha256": "dcf9afd8d9976835548c9b1a6c32c8d88e742484a07e7421ba87beaad2a1d83e"
+      },
+      {
+        "article_no": "第十六条",
+        "number": 16,
+        "chars": 268,
+        "sha256": "6aa55d2fac2ccd51f2387a86dea7c4a18a240d9cd54f76e9b5085b7d330dcc0a"
+      },
+      {
+        "article_no": "第二十一条",
+        "number": 21,
+        "chars": 118,
+        "sha256": "d8686a15b02f0b4e7d97362bdade7db814f81a56f4dbae73044606d3ea713608"
+      }
+    ],
+    "warnings": [],
+    "text_urls": [
+      "https://fswh.lncourt.gov.cn/article/detail/2025/08/id/8935560.shtml"
+    ],
+    "verified_at": "2026-12-06"
+  }
+}

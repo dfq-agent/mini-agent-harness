@@ -1,0 +1,9 @@
+{
+  "id": "female_protection",
+  "name": "女职工/三期",
+  "keywords": ["怀孕", "孕期", "产期", "哺乳期", "三期", "女职工"],
+  "required_slots": ["employment_status", "end_date", "monthly_wage"],
+  "evidence": ["诊断/生育证明", "调岗降薪通知", "解除通知", "工资流水"],
+  "actions": ["保留孕期/生育证据", "禁止违法解除；向工会/妇联/劳动监察求助", "申请仲裁", "转 12348/法律援助"],
+  "escalate": "被辞退、被降薪、被强制调岗"
+}

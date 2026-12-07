@@ -1,0 +1,9 @@
+{
+  "id": "non_compete",
+  "name": "竞业限制",
+  "keywords": ["竞业限制", "竞业协议", "竞业补偿", "违约金"],
+  "required_slots": ["start_date", "end_date", "monthly_wage"],
+  "evidence": ["竞业协议", "补偿转账记录", "新单位情况", "原单位通知"],
+  "actions": ["核对协议范围和补偿", "保留补偿/违约证据", "主张补偿或解除竞业限制", "复杂转 12348"],
+  "escalate": "违约金过高、补偿未付、范围过宽"
+}

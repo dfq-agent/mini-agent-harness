@@ -46,11 +46,19 @@ def ping() -> str:
     return text_of(response)
 
 
-def chat(messages: list, tools: list | None = None, system: str | None = None):
-    """发一次请求。tools/system 为空时不传，保持请求干净。"""
-    kwargs = {"model": MODEL, "max_tokens": 2000, "messages": messages}
+def chat(
+    messages: list,
+    tools: list | None = None,
+    system: str | None = None,
+    temperature: float | None = None,
+    max_tokens: int = 2000,
+):
+    """发一次请求。tools/system/temperature 为空时不传，保持请求干净。"""
+    kwargs = {"model": MODEL, "max_tokens": max_tokens, "messages": messages}
     if tools:
         kwargs["tools"] = tools
     if system:
         kwargs["system"] = system
+    if temperature is not None:
+        kwargs["temperature"] = temperature
     return _client.messages.create(**kwargs)

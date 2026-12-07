@@ -1,0 +1,9 @@
+{
+  "id": "social_insurance",
+  "name": "社保",
+  "keywords": ["社保", "社会保险", "没交社保", "断缴", "公积金"],
+  "required_slots": ["start_date", "monthly_wage", "social_insurance"],
+  "evidence": ["社保记录", "工资流水", "劳动合同"],
+  "actions": ["查询社保记录", "向社保稽核/劳动监察投诉", "注意仲裁受理范围", "复杂转 12348"],
+  "escalate": "长期断缴、基数不符、影响待遇"
+}

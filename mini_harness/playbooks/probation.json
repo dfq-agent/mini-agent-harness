@@ -1,0 +1,9 @@
+{
+  "id": "probation",
+  "name": "试用期",
+  "keywords": ["试用期", "试用期辞退", "试用期工资", "延长试用期"],
+  "required_slots": ["start_date", "monthly_wage", "contract_signed"],
+  "evidence": ["劳动合同/offer", "工资流水", "考勤", "辞退记录"],
+  "actions": ["核对试用期长度和工资", "保留合同和工资证据", "协商/投诉/仲裁", "复杂转 12348"],
+  "escalate": "试用期超长、工资低于下限、辞退理由不明"
+}

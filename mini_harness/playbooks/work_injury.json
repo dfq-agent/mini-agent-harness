@@ -1,0 +1,9 @@
+{
+  "id": "work_injury",
+  "name": "工伤",
+  "keywords": ["工伤", "工伤认定", "上班受伤", "下班路上受伤", "职业病"],
+  "required_slots": ["start_date", "work_injury_date", "social_insurance"],
+  "evidence": ["诊断证明", "事故证明", "劳动关系证据", "社保记录"],
+  "actions": ["尽快就医并保留票据", "单位 30 日内/个人 1 年内申请工伤认定", "申请劳动能力鉴定", "转 12348/法律援助"],
+  "escalate": "伤情重、单位不配合、超过认定时限"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "illegal_termination",
+  "name": "违法解除",
+  "keywords": ["违法解除", "违法辞退", "开除", "辞退", "解雇", "被辞退", "公司把我开了", "把我开", "解除劳动合同", "单方面解除"],
+  "required_slots": ["employment_status", "end_date", "start_date", "monthly_wage"],
+  "evidence": ["解除通知", "聊天记录", "录音", "考勤", "工资流水"],
+  "actions": ["不要签个人原因离职/已结清", "保留解除证据", "1 年内申请仲裁", "复杂/高额转 12348"],
+  "escalate": "解除理由争议大、金额高、证据不足"
+}
